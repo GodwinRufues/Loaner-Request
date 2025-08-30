@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_action_param_map">
+    <sys_sg_action_param_map action="INSERT_OR_UPDATE">
+        <button display_value="New Button (Loaner Request)">5b5453ebc3232210b541f9477d013137</button>
+        <item_parameter display_value="Loaner Request cmdb_ci">535453ebc3232210b541f9477d013136</item_parameter>
+        <sys_class_name>sys_sg_action_param_map</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-30 08:56:19</sys_created_on>
+        <sys_id>175453ebc3232210b541f9477d01314a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>535453ebc3232210b541f9477d013136</sys_name>
+        <sys_package display_value="Loaner Request" source="x_772049_loaner_re">5bb25f63c3232210b541f9477d01310d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">5bb25f63c3232210b541f9477d01310d</sys_scope>
+        <sys_update_name>sys_sg_action_param_map_175453ebc3232210b541f9477d01314a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-30 08:56:19</sys_updated_on>
+        <ui_parameter display_value="Configuration item">1b5453ebc3232210b541f9477d013148</ui_parameter>
+    </sys_sg_action_param_map>
+</record_update>
