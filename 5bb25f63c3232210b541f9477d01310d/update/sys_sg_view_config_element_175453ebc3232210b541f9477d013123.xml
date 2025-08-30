@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_view_config_element">
+    <sys_sg_view_config_element action="INSERT_OR_UPDATE">
+        <creation_method/>
+        <name>opened_by.avatar-FieldValue</name>
+        <sys_class_name>sys_sg_view_config_element</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-30 08:56:19</sys_created_on>
+        <sys_id>175453ebc3232210b541f9477d013123</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>opened_by.avatar-FieldValue</sys_name>
+        <sys_package display_value="Loaner Request" source="x_772049_loaner_re">5bb25f63c3232210b541f9477d01310d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">5bb25f63c3232210b541f9477d01310d</sys_scope>
+        <sys_update_name>sys_sg_view_config_element_175453ebc3232210b541f9477d013123</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-30 08:56:19</sys_updated_on>
+        <view_config display_value="Loaner Request Detail Screen View Config">035413ebc3232210b541f9477d0131e1</view_config>
+        <view_template_slot display_value="image_01">caf849b041275010f877183fc9b8be4e</view_template_slot>
+    </sys_sg_view_config_element>
+</record_update>

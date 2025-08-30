@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-30 08:53:24</sys_created_on>
+        <sys_id>a4b3d3abc3232210b541f9477d01317e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_772049_loaner_re_loaner_request.x_772049_loaner_re.loaner_request_user</sys_name>
+        <sys_package display_value="Loaner Request" source="x_772049_loaner_re">5bb25f63c3232210b541f9477d01310d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">5bb25f63c3232210b541f9477d01310d</sys_scope>
+        <sys_security_acl display_value="x_772049_loaner_re_loaner_request">24b3d3abc3232210b541f9477d01317b</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_a4b3d3abc3232210b541f9477d01317e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-30 08:53:24</sys_updated_on>
+        <sys_user_role display_value="x_772049_loaner_re.loaner_request_user" name="x_772049_loaner_re.loaner_request_user">a6e29b2bc3232210b541f9477d01315c</sys_user_role>
+    </sys_security_acl_role>
+</record_update>
